@@ -19,7 +19,7 @@ metadata:
     short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6q0349_000-X.yaml, hash: 'sha256:bbf955f294e0157ec9b901087e139686b0fe49496c2e78d0506bff24d0be7767'}
+  - {seq: 0, filename: KR6q0349_000-X.yaml, hash: 'sha256:7d7a9c3e53245c6d66b344f31e47afb16e83fa0e338496f23071d632ec5c36f2'}
   - {seq: 1, filename: KR6q0349_001-X.yaml, hash: 'sha256:04235e8d7156772a667911e997a8d84ba2e3916f02d3718918b9e4625c69347f'}
   - {seq: 2, filename: KR6q0349_002-X.yaml, hash: 'sha256:4673d7523b3ae0678650ddbcaa5b1985b345e9383713fe40e0a2325e59c0d404'}
   - {seq: 3, filename: KR6q0349_003-X.yaml, hash: 'sha256:4f792e14037019c353cce66de195dd1e857d5985db80e07701a0c4175a0e2602'}
@@ -27,7 +27,7 @@ assets:
   - {seq: 5, filename: KR6q0349_005-X.yaml, hash: 'sha256:cd51a98b8b20b5587fcf3471ae06bec52017f8e75709eec8b6e9a574f416cb10'}
   - {seq: 6, filename: KR6q0349_006-X.yaml, hash: 'sha256:bc61c1549226bea172c2414dfbfa583cee4a81e2f8bf463d9a38b559f1dea4ff'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6q0349_000-X.markers.yaml, hash: 'sha256:11eef2b5f25b9c982649f39fc4abe35a2242ac8da619a36883d8f41b3c35d6ca'}
+  - {seq: 0, role: markers, filename: assets/KR6q0349_000-X.markers.yaml, hash: 'sha256:ce72787d74cc5f1ffeb12780746dc9eb8200905b7c225b41b2992c940c9a4358'}
   - {seq: 1, role: markers, filename: assets/KR6q0349_001-X.markers.yaml, hash: 'sha256:121b51b204323a2e8badeee5824605510c8cb4f6d4588b97e71a0fdd50870f3e'}
   - {seq: 2, role: markers, filename: assets/KR6q0349_002-X.markers.yaml, hash: 'sha256:888312eaaeee554a9aedf1628a206d271db44395703f34adfcc743adca7c4690'}
   - {seq: 3, role: markers, filename: assets/KR6q0349_003-X.markers.yaml, hash: 'sha256:66f1ffe812244b3ddf29d3688b094cb1e68c49014a2a3a7a6001c1650e32f722'}
@@ -39,7 +39,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0349_X_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: No. 1416-A 瑞巖恕中和尚語錄序
@@ -49,7 +49,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0349_X_000-mulu-2
     span:
-    - front
+    - body
     - 791
     - 791
   label: 恕中和尚語錄目錄
@@ -3515,4 +3515,4 @@ table_of_contents:
   label: 送心泉毖上人謁空室和尚
   type: mulu
   level: 1
-hash: sha256:62409575a15148e20456cfd390dd0851754d00c3252fcbc7adcedde9337e0a2b
+hash: sha256:33104b73230e227fc21c5462cdb568ab7d48dda32754a66d854bdf2a539c0769
